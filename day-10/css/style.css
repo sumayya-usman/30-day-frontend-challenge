@@ -1,0 +1,26 @@
+body {
+    background-color: #f4f7fb;
+}
+h1{
+
+}
+
+h1, h2, h3 {
+  color: #0b2a6b;
+}
+
+.hero {
+  background-color: rgb(250, 250, 251);
+}
+
+.skills {
+  background-color: rgb(158, 201, 225);
+}
+
+#main-title {
+  text-transform: uppercase;
+}
+
+nav a {
+    text-decoration: none;
+}
