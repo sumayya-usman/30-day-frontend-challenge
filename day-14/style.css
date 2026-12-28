@@ -1,0 +1,47 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+ position: relative;
+ width: 300px;
+ padding: 30px;
+ background: lightgrey;
+}
+
+
+.navbar{
+    background-color:#0b2a6b;
+    color: white;
+    padding: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+}
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #0b2a6b;
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+    border-radius: 50%;
+}
+
+
+.badge {
+ position: absolute;
+ top: 10px;
+ right: 10px;
+ background: green;
+ color: white;
+ padding: 5px 10px;
+ border-radius: 50%;
+}
